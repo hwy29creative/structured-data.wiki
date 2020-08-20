@@ -57,14 +57,14 @@ Select "This Trigger Fires on Some Page Views" Select "Page URL" in the next dro
 
 Click "Save" in the top right corner for both the Trigger and the Tag
 
-
+![](https://user-images.githubusercontent.com/69822549/90832472-13834b00-e303-11ea-8ae5-5817377bc911.png)
 
 Click "Submit" in the top right corner
 
-
+![](https://user-images.githubusercontent.com/69822549/90832478-17af6880-e303-11ea-965a-0fdaa505945f.png)
 
 Click "Publish"
 
-
+![](https://user-images.githubusercontent.com/69822549/90832485-1aaa5900-e303-11ea-9513-a8790166c77f.png)
 
 Test your structured data by putting the pages you have implemented to on https://search.google.com/test/rich-results to ensure that there are no errors or warnings. Adjust as necessary. 
