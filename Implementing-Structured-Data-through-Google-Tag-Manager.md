@@ -4,7 +4,7 @@ Each structured data template is setup with JSON-LD and is set to the specificat
 
 "name": "[NAME OF VINEYARD]", 
 
-- we would want to update the [NAME OF VINEYARD] to be the name of the client that structured data is being implemented for without brackets. For Baldacci Vineyards, this would be 
+We would want to update the [NAME OF VINEYARD] to be the name of the client that structured data is being implemented for without brackets. For Baldacci Vineyards, this would be 
 
 "name": "Baldacci Family Vineyards"
 
