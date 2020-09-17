@@ -1,4 +1,4 @@
-<script>
+`<script>
 (function(){
   var data = {
   "@context": "https://schema.org/", 
@@ -46,4 +46,4 @@
   script.innerHTML = JSON.stringify(data);
   document.getElementsByTagName('head')[0].appendChild(script); 
 })(document);
-</script>
+</script>`
